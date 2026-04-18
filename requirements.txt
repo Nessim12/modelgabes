@@ -1,0 +1,15 @@
+torch
+torchvision
+rasterio
+geopandas
+opencv-python
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+numpy
+pillow
+requests
+pystac-client
+stackstac
+rioxarray

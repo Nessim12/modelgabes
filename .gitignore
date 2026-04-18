@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# AI Models & Data
+models/*.pth
+dataset/
+inputs/
+outputs/
+*.tif
+*.tiff
+
+# IDEs
+.vscode/
+.idea/
